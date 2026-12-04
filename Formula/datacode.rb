@@ -6,27 +6,27 @@ class Datacode < Formula
   desc "AI coding agent for the terminal"
   homepage "https://github.com/sagiller/datacode-releases"
   license "MIT"
-  version "1.4.0"
+  version "1.5.0"
 
   depends_on "ripgrep"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/sagiller/datacode-releases/releases/download/v1.4.0/datacode-darwin-arm64.zip"
-      sha256 "e1ad0486c09f0d2710d3fb2f1cedd08fd4208259b6cf228147ad1801da1241bd"
+      url "https://github.com/sagiller/datacode-releases/releases/download/v1.5.0/datacode-darwin-arm64.zip"
+      sha256 "7f488a67a9593e03028699bf6290a4afb89359a15f1d3028a21f57fcaf2c24eb"
     else
-      url "https://github.com/sagiller/datacode-releases/releases/download/v1.4.0/datacode-darwin-x64.zip"
-      sha256 "819b4bc9061dece60413746e99a6d3ef050fc0f18bf25c945ea7d562da16dcdd"
+      url "https://github.com/sagiller/datacode-releases/releases/download/v1.5.0/datacode-darwin-x64.zip"
+      sha256 "985c88b094792a5dd39e2e36422aa1caee5e613eb457fd9000ca45db0345a8f4"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/sagiller/datacode-releases/releases/download/v1.4.0/datacode-linux-arm64.tar.gz"
-      sha256 "dcf09ad99e323cc6a89dc02b9ae9b405efb85a6463d0ad9e18ee6c0852eb7a85"
+      url "https://github.com/sagiller/datacode-releases/releases/download/v1.5.0/datacode-linux-arm64.tar.gz"
+      sha256 "92a0e20c9830ce3a097c1739b9fc7c611557e6546f0c988487a649d75de4d221"
     else
-      url "https://github.com/sagiller/datacode-releases/releases/download/v1.4.0/datacode-linux-x64.tar.gz"
-      sha256 "0e703bea94ccd96dd95365cf670975547c3ddfee78bd9b2585f971653aa0098c"
+      url "https://github.com/sagiller/datacode-releases/releases/download/v1.5.0/datacode-linux-x64.tar.gz"
+      sha256 "9f3a3e5c0803a10e2189c42334854f4e51516d661623c7cecbf66199e051d855"
     end
   end
 
